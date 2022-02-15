@@ -1,4 +1,4 @@
-# Google Colab Code Basic Example
+# Google Colab - Basic Code Example
 
 ```py
 #Installing the kora.selenium package, and importing them
